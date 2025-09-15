@@ -1,0 +1,51 @@
+/* Reset e fundo da página */
+body {
+  margin: 0;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 5px;
+  height: 100vh;
+  padding: 5px;
+  box-sizing: border-box;
+  border: 2px solid black;
+}
+
+/* Áreas individuais */
+.header {
+  background-color: #03A9F4;
+  color: white;
+  padding: 10px;
+  grid-column: 1 / 3;
+}
+
+.hero {
+  background-color: #f44336;
+  color: white;
+  padding: 10px;
+  grid-column: 1 / 3;
+}
+
+.content {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+}
+
+.sidebar {
+  background-color: #673AB7;
+  color: white;
+  padding: 10px;
+}
+
+.footer {
+  background-color: #616161;
+  color: white;
+  padding: 10px;
+  grid-column: 1 / 3;
+}
